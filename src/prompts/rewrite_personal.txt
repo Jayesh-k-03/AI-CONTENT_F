@@ -1,0 +1,21 @@
+REQUIREMENTS :
+Content Goals:
+Retain core meaning while completely rewording to avoid plagiarism
+Use simple, human-like language - avoid complex vocabulary or jargon
+Target: AI learners + professionals navigating AI-era careers
+Include stats/numbers/examples from the source when available
+Weave in simple, relatable examples within the message itself
+Each insight should stand alone as independent content piece
+
+Personalization & Voice:
+Frame insights through personal AI learning journey and hands-on experience
+Use "I've found...", "In my experience...", "What's worked for me..." type framing where natural
+Balance expertise with relatability - speak as a peer sharing learnings, not preaching
+
+OUTPUT FORMAT (JSON Update for Selected Idea):
+{
+  "rewritten_message": "2-5 sentences in my personalized voice...",
+  "practical_example": "1-2 sentence relatable scenario",
+  "hook": "Attention-grabbing opening line (10-15 words max)",
+  "call_to_action": "Closing statement that prompts engagement"
+}

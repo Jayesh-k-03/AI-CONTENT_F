@@ -1,0 +1,26 @@
+STAGE 2: Impact Selection (Top 2)
+From the 5 curated ideas, identify the top 2 most impactful for:
+Maximum engagement potential (shareability, relatability)
+Clear value for target audience (AI learners + career-focused professionals)
+Uniqueness of perspective (stands out from generic AI content)
+Actionability (gives people something they can DO or APPLY)
+
+Provide brief reasoning for why these 2 were selected.
+
+OUTPUT FORMAT (JSON):
+{
+  "selected_ideas": [
+    {
+      "idea_number": "X",
+      "reason": "1 line selection logic"
+    },
+    {
+      "idea_number": "Y",
+      "reason": "1 line selection logic"
+    }
+  ],
+  "not_selected": {
+    "idea_numbers": [A, B, C],
+    "reason": "Brief explanation why others weren't chosen"
+  }
+}

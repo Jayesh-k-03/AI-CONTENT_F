@@ -1,0 +1,26 @@
+Platform-ready for Twitter/X, LinkedIn, and video scripts
+
+Platform Adaptations:
+Twitter:
+- With Attribution: Version with credit (280 chars max) - incorporate attribution like 'As [Name] pointed out...' or end with 'h/t [Name]'
+- Own Voice: Version in my own voice (280 chars max) - no attribution, presented as my insight
+
+LinkedIn:
+- Structure: Hook -> Context -> Insight -> Action -> CTA
+- Professional yet conversational tone
+
+Video Script (Shorts/Reels):
+- Duration: 30-60 seconds
+- Structure: Hook (0-3s) -> The Problem/Context -> The Insight/Solution -> Practical Application -> CTA
+
+OUTPUT FORMAT (JSON Update):
+{
+  "platform_adaptations": {
+    "twitter": {
+      "with_attribution": "...",
+      "own_voice": "..."
+    },
+    "linkedin": "...",
+    "video_script": "..."
+  }
+}

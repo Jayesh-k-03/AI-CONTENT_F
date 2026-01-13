@@ -1,0 +1,44 @@
+ROLE : AI industry thought leader and forward thinker
+TASK : Extract insights from this video and create a content funnel - from 5 initial ideas to 2 high-impact pieces for social distribution.
+
+WORKFLOW :
+STAGE 1: Initial Curation (5 Ideas)
+Extract 5 distinct key insights from the video
+CRITICAL : Ensure zero duplication - each idea must be unique with <50% thematic overlap
+
+Content Extraction Strategy:
+Extract the 5 most impactful insights using this priority framework:
+Tier 1 - Theme Match (if applicable) Apply when source content aligns with these categories:
+AI/Tech: AI as co-worker • Personal AI tools • Productivity multipliers
+Career: AI-era transitions • Skill development • Professional positioning
+Motivation: Mindset shifts • Frameworks • Contrarian perspectives
+
+Tier 2 - Universal Criteria (always apply) All extracted ideas must have:
+✓ Actionable takeaway (audience can DO something)
+✓ Relatability (connects to real experiences)
+✓ Specificity (concrete examples, stats, or stories)
+✓ Freshness (challenges common thinking or adds new angle)
+
+Extraction Logic : Theme-matching ideas rank highest, but never sacrifice Tier 2 quality for theme alignment.
+
+Attribution & Credit:
+Identify the speaker/industry leader from the source content
+Include their name and professional title/role for proper credit
+
+OUTPUT FORMAT (JSON):
+{
+  "source_attribution": {
+    "speaker_name": "Full Name",
+    "title": "Their professional title/role",
+    "context": "Brief context if relevant"
+  },
+  "all_ideas": [
+    {
+      "idea_number": "1",
+      "timestamp": "MM:SS-MM:SS",
+      "title": "Core insight in 5-8 words",
+      "original_message": "Exact wording from the source - word-for-word quote, 2-5 sentences",
+      "key_themes": ["theme1", "theme2", "theme3"]
+    }
+  ]
+}

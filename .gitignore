@@ -1,0 +1,39 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+env/
+.env/
+venv/
+.venv/
+
+# Environment variables and secrets
+.env
+.streamlit/secrets.toml
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+*.egg
+eggs/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+
+# Streamlit cache/state
+.streamlit/cache/
+.streamlit/state/
+
+# Outputs (keep sample)
+outputs/**
+!outputs/sample_output.json
