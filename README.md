@@ -10,6 +10,12 @@ AI-powered pipeline that extracts insights from a YouTube video or PDF, selects 
 - Stage 4: Generate Twitter/X, LinkedIn, and video script content
 - Clean dashboard + raw JSON outputs
 
+<img width="1919" height="862" alt="image" src="https://github.com/user-attachments/assets/4428ba7e-616c-475e-8f19-9a85b9fd6097" />
+
+<img width="1919" height="801" alt="image" src="https://github.com/user-attachments/assets/9c804b2a-1a86-4874-b30e-5279ac545d6d" />
+
+
+
 ## Quick Start (Windows)
 1. Create and activate a virtual environment:
    ```
@@ -74,3 +80,4 @@ Key files:
 
 ## License
 Specify your license here (e.g., MIT) and include a `LICENSE` file if applicable.
+
